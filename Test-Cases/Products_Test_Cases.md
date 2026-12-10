@@ -146,9 +146,9 @@
 
 **Expected Result:** The product details page should display the correct product information.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Sauce Labs Backpack details page was displayed successfully, showing the correct product name, description, image, and price.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
