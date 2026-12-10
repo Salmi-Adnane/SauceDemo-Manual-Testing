@@ -103,9 +103,9 @@
 
 **Expected Result:** Both selected products should appear in the shopping cart.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Sauce Labs Backpack ($29.99) and Sauce Labs Bike Light ($9.99) were both displayed correctly in the shopping cart.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
