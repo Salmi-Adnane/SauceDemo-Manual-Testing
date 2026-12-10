@@ -155,9 +155,9 @@
 
 **Expected Result:** The application should navigate to the Checkout Information page.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Checkout: Your Information page was displayed successfully with the First Name, Last Name, and Zip/Postal Code fields.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
