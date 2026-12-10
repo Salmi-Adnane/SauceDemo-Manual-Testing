@@ -1,4 +1,4 @@
-# Products Module – Test Cases
+# Products Module – Test Cases.
 
 ## Test Case 1: TC_PRODUCT_001
 
