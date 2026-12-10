@@ -1,6 +1,6 @@
-# Products Module – Test Cases.
+# Products Module – Test Cases
 
-## Test Case 1: TC_PRODUCT_001
+## 1. Test Case: TC_PRODUCT_001
 
 **Title:** Verify Products Page Display
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Test Case 2: TC_PRODUCT_002
+## 2. Test Case: TC_PRODUCT_002
 
 **Title:** Verify Product Names and Prices
 
@@ -38,7 +38,7 @@
 
 ---
 
-## Test Case 3: TC_PRODUCT_003
+## 3. Test Case: TC_PRODUCT_003
 
 **Title:** Verify Product Images
 
@@ -57,7 +57,7 @@
 
 ---
 
-## Test Case 4: TC_PRODUCT_004
+## 4. Test Case: TC_PRODUCT_004
 
 **Title:** Sort Products by Name (A to Z)
 
@@ -76,7 +76,7 @@
 
 ---
 
-## Test Case 5: TC_PRODUCT_005
+## 5. Test Case: TC_PRODUCT_005
 
 **Title:** Sort Products by Name (Z to A)
 
@@ -95,7 +95,7 @@
 
 ---
 
-## Test Case 6: TC_PRODUCT_006
+## 6. Test Case: TC_PRODUCT_006
 
 **Title:** Sort Products by Price (Low to High)
 
@@ -114,7 +114,7 @@
 
 ---
 
-## Test Case 7: TC_PRODUCT_007
+## 7. Test Case: TC_PRODUCT_007
 
 **Title:** Sort Products by Price (High to Low)
 
@@ -133,7 +133,7 @@
 
 ---
 
-## Test Case 8: TC_PRODUCT_008
+## 8. Test Case: TC_PRODUCT_008
 
 **Title:** Verify Product Details Page
 
@@ -152,7 +152,7 @@
 
 ---
 
-## Test Case 9: TC_PRODUCT_009
+## 9. Test Case: TC_PRODUCT_009
 
 **Title:** Verify Add to Cart Button
 
@@ -171,7 +171,7 @@
 
 ---
 
-## Test Case 10: TC_PRODUCT_010
+## 10. Test Case: TC_PRODUCT_010
 
 **Title:** Verify Shopping Cart Badge Update
 
@@ -187,3 +187,39 @@
 **Actual Result:** The shopping cart badge displayed the number 1, and Sauce Labs Backpack was successfully displayed in the shopping cart.
 
 **Status:** PASSED.
+
+---
+
+## 11. Test Execution Summary – Products Module
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 10 |
+| Passed | 10 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Executed | 0 |
+| Pass Rate | 100% |
+
+**Module Status:** Completed
+
+All 10 Products Module test cases were executed successfully. No failures were reported.
+
+---
+
+## 12. Evidence
+
+Screenshots are stored in the `Evidence/` directory.
+
+| Test Case ID | Evidence File |
+|---|---|
+| TC_PRODUCT_001 | TC_PRODUCT_001_Passed.png |
+| TC_PRODUCT_002 | TC_PRODUCT_002_Passed.png |
+| TC_PRODUCT_003 | TC_PRODUCT_003_Passed.png |
+| TC_PRODUCT_004 | TC_PRODUCT_004_Passed.png |
+| TC_PRODUCT_005 | TC_PRODUCT_005_Passed.png |
+| TC_PRODUCT_006 | TC_PRODUCT_006_Passed.png |
+| TC_PRODUCT_007 | TC_PRODUCT_007_Passed.png |
+| TC_PRODUCT_008 | TC_PRODUCT_008_Passed.png |
+| TC_PRODUCT_009 | TC_PRODUCT_009_Passed.png |
+| TC_PRODUCT_010 | TC_PRODUCT_010_Passed.png |
