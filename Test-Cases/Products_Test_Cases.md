@@ -127,9 +127,9 @@
 
 **Expected Result:** Products should be sorted by descending price.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Products were sorted correctly by price in descending order (highest to lowest).
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
