@@ -120,9 +120,9 @@
 
 **Expected Result:** The cart badge should display the number 2.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The shopping cart badge correctly displayed the number 2 after adding two products.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
