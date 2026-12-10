@@ -266,9 +266,9 @@
 - Login is rejected if username matching is case-sensitive.
 - An appropriate error message is displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** The login attempt was rejected, and the following error message was displayed: "Epic sadface: Username and password do not match any user in this service."
 
-**Status:** Not Executed
+**Status:** PASSED
 
 ---
 
