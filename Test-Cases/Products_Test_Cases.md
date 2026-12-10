@@ -165,9 +165,9 @@
 
 **Expected Result:** The product should be added to the cart, and the button should change to Remove.
 
-**Actual Result:** Not Executed.
+**Actual Result:** After clicking Add to Cart, the button changed to Remove, confirming that the product was added to the cart.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
