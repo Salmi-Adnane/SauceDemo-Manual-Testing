@@ -137,9 +137,9 @@
 
 **Expected Result:** The Products page should be displayed successfully.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The application successfully navigated back to the Products page after clicking Continue Shopping.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
