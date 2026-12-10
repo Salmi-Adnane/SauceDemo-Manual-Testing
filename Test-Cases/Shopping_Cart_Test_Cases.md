@@ -47,9 +47,9 @@
 
 **Expected Result:** The product quantity should be displayed correctly.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Sauce Labs Backpack quantity was displayed correctly as 1 in the shopping cart.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
