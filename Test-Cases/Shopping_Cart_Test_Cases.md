@@ -12,9 +12,9 @@
 
 **Expected Result:** The Shopping Cart page should be displayed successfully.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Shopping Cart page was displayed successfully.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
