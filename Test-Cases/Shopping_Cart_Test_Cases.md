@@ -173,6 +173,6 @@
 
 **Expected Result:** The Shopping Cart page should display no products.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Shopping Cart page displayed no products, and the cart badge was no longer visible.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
