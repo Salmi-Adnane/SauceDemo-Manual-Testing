@@ -108,9 +108,9 @@
 
 **Expected Result:** Products should be sorted by ascending price.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Products were sorted correctly by price in ascending order (lowest to highest).
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
