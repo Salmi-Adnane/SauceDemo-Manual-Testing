@@ -185,9 +185,9 @@
 - Login is rejected.
 - A username required validation message is displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** The login attempt was rejected, and the following error message was displayed: "Epic sadface: Username is required".
 
-**Status:** Not Executed
+**Status:** PASSED
 
 ---
 
