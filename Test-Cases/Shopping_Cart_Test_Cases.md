@@ -30,9 +30,9 @@
 
 **Expected Result:** The selected product should appear correctly in the shopping cart.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Sauce Labs Backpack was displayed correctly in the shopping cart with the price $29.99.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
