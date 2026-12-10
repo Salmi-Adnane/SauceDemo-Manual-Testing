@@ -74,9 +74,9 @@
 - An error message indicates that the user is locked out.
 - The user remains on the login page.
 
-**Actual Result:** Not Executed
+**Actual Result:** The login attempt was rejected, and an error message was displayed for the locked-out user.
 
-**Status:** Not Executed
+**Status:** PASSED
 
 ---
 
