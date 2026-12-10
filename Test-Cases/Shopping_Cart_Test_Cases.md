@@ -1,4 +1,4 @@
-# Shopping Cart Module – Test Cases
+# Shopping Cart Module – Test Cases.
 
 ## Test Case 1: TC_CART_001
 **Title:** Verify Shopping Cart Page Display
