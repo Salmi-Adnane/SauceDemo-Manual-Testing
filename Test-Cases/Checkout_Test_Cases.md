@@ -13,9 +13,9 @@
 
 **Expected Result:** The Checkout Information page should be displayed with First Name, Last Name, and Zip/Postal Code fields.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The Checkout: Your Information page was displayed successfully with the First Name, Last Name, and Zip/Postal Code fields.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
