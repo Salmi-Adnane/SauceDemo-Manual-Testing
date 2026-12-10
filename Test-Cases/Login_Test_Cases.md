@@ -45,9 +45,9 @@
 - The products page is displayed.
 - The Products title is visible.
 
-**Actual Result:** Not Executed
+**Actual Result:** User successfully logged in and the Products page was displayed.
 
-**Status:** Not Executed
+**Status:** PASSED
 
 ---
 
