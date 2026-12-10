@@ -176,3 +176,17 @@
 **Actual Result:** The Shopping Cart page displayed no products, and the cart badge was no longer visible.
 
 **Status:** PASSED.
+
+## Test Execution Summary – Shopping Cart Module
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 10 |
+| Passed | 10 |
+| Failed | 0 |
+| Not Executed | 0 |
+| Pass Rate | 100% |
+
+**Module Status:** Completed
+
+All 10 Shopping Cart Module test cases were executed successfully. No failures were reported.
