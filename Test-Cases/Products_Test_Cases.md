@@ -51,9 +51,9 @@
 
 **Expected Result:** Product images should be displayed correctly.
 
-**Actual Result:** Not Executed.
+**Actual Result:** All six product images were displayed correctly without missing or broken images.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
