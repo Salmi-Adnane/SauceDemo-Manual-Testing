@@ -13,9 +13,9 @@
 
 **Expected Result:** The Products page should be displayed successfully.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The Products page was displayed successfully, and the product listing was visible.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
