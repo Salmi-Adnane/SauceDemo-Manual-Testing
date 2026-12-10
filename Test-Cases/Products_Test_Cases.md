@@ -89,9 +89,9 @@
 
 **Expected Result:** Products should be sorted alphabetically from Z to A.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Products were sorted correctly in alphabetical descending order (Z to A).
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
