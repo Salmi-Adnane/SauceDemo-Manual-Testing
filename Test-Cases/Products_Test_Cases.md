@@ -184,6 +184,6 @@
 
 **Expected Result:** The cart badge should display the correct number of added products.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The shopping cart badge displayed the number 1, and Sauce Labs Backpack was successfully displayed in the shopping cart.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
