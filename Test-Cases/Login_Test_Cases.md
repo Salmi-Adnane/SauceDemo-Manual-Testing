@@ -158,9 +158,9 @@
 - An appropriate error message is displayed.
 - The user remains on the login page.
 
-**Actual Result:** Not Executed
+**Actual Result:** The login attempt was rejected, and the error message "Epic sadface: Username and password do not match any user in this service." was displayed.
 
-**Status:** Not Executed
+**Status:** PASSED
 
 ---
 
