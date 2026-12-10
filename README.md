@@ -2,116 +2,105 @@
 
 ## 📌 Project Overview
 
-This project demonstrates my practical skills in Manual Software Testing and Functional Quality Assurance using the SauceDemo demo e-commerce application.
+This project demonstrates practical skills in Manual Software Testing and Functional Quality Assurance using the SauceDemo demo e-commerce application.
 
-The objective is to validate application functionalities, execute positive and negative test scenarios, identify unexpected behavior, and document test results using structured QA documentation.
+The objective is to validate the main functionalities of an e-commerce application, identify potential defects, execute structured test cases, and document test results with supporting evidence.
 
 **Application Under Test:** [SauceDemo](https://www.saucedemo.com/)
 
-**Project Type:** Manual Testing – Functional Testing
+**Testing Type:** Manual Testing
 
 **Project Status:** In Progress
 
-**Current Testing Module:** Login
+## 🎯 Testing Scope
 
----
+The project covers the following application modules:
 
-## 🎯 Testing Objectives
-
-- Validate application functionality against expected results.
-- Verify positive and negative user scenarios.
-- Identify and document unexpected application behavior.
-- Design and execute structured test cases.
-- Capture execution evidence through screenshots.
-- Apply professional Software Testing and QA practices.
-
----
-
-## 🔍 Testing Scope
-
-The following modules are included in the project scope:
-
-| Module | Testing Activities | Status |
-|---|---|---|
-| Login | Authentication and input validation | Completed |
-| Products | Product listing and sorting | Planned |
-| Shopping Cart | Add and remove products | Planned |
-| Checkout | Customer information and order process | Planned |
-| Navigation | Application navigation and usability | Planned |
-
----
-
-## 🧪 Testing Types
-
-**Executed:**
-- Functional Testing
-- Positive Testing
-- Negative Testing
-- UI Validation
-
-**Planned:**
-- End-to-End Testing
-- Regression Testing
-- Additional Functional Testing
-
----
-
-## 🛠️ Tools & Technologies
-
-- Manual Testing
-- GitHub
-- Markdown
-- Microsoft Excel
-- Web Browser
-
----
-
-## 📂 Project Documentation
-
-| Folder | Description |
-|---|---|
-| Test-Plan | Test strategy and scope |
-| Test-Cases | Detailed test scenarios and test cases |
-| Test-Execution | Test execution results and reports |
-| Evidence | Screenshots supporting test execution |
-
----
+| Module | Status | Test Cases |
+|---|---|---:|
+| Login | Completed | 10 |
+| Products | Completed | 10 |
+| Shopping Cart | Planned | - |
+| Checkout | Planned | - |
+| Navigation | Planned | - |
 
 ## 📊 Test Execution Summary
 
-### Login Module
-
 | Metric | Result |
 |---|---:|
-| Total Test Cases | 10 |
-| Passed | 10 |
+| Total Executed Test Cases | 20 |
+| Passed | 20 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Executed | 0 |
 | Pass Rate | 100% |
+| Evidence Screenshots | 20 |
 
-**Execution Status:** Completed
+## 🧪 Testing Activities
 
-**Evidence:** 10 screenshots collected and stored in the Evidence directory.
+- Analysis of application functionality.
+- Test scenario identification.
+- Test case design and documentation.
+- Manual test execution.
+- Positive and negative testing.
+- Functional validation.
+- Evidence collection and documentation.
+- Test execution reporting.
 
-*These statistics apply only to the Login module, not to the entire application.*
+## 📂 Repository Structure
 
----
+```text
+saucedemo-manual-testing/
+│
+├── README.md
+│
+├── Test-Plan/
+│   └── Test_Plan.md
+│
+├── Test-Cases/
+│   ├── Login_Test_Cases.md
+│   └── Products_Test_Cases.md
+│
+├── Test-Execution/
+│   └── Test_Execution_Report.md
+│
+└── Evidence/
+    ├── TC_LOGIN_001_Passed.png
+    ├── ...
+    └── TC_PRODUCT_010_Passed.png
+```
 
-## 👨‍💻 About Me
+## 📈 Skills Demonstrated
 
-**Adnane SALMI**
+- Manual Software Testing
+- Functional Testing
+- Test Case Design
+- Positive and Negative Testing
+- Test Execution
+- UI Validation
+- Test Documentation
+- Defect-Oriented Testing
+- Evidence Management
 
-QA Engineer | Functional Testing | Software Quality Assurance
+## 📌 Project Deliverables
 
-I have more than 3 years of experience in software testing and quality assurance, with experience in analyzing requirements, designing and executing test cases, validating application behavior, and documenting test results.
+- Test Plan
+- Login Test Cases
+- Products Test Cases
+- Test Execution Report
+- Execution Evidence Screenshots
 
-I am also developing my skills in QA Automation and exploring the application of Artificial Intelligence in Software Testing.
+## 🚀 Future Improvements
 
-**LinkedIn:** [Adnane SALMI](https://www.linkedin.com/in/salmi-adnane/)
+- Shopping Cart Testing
+- Checkout Process Testing
+- Navigation Testing
+- API Testing
+- Test Automation
 
-**GitHub:** [Salmi-Adnane](https://github.com/Salmi-Adnane)
+## 👨‍💻 Author
 
----
+**QA Engineer | Software Testing & Quality Assurance**
 
-*This project is developed for practical learning, continuous improvement, and professional QA portfolio purposes.*
+GitHub: [Salmi-Adnane](https://github.com/Salmi-Adnane)
+
+LinkedIn: [Adnane Salmi](https://www.linkedin.com/in/salmi-adnane/)
