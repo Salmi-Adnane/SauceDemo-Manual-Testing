@@ -65,9 +65,9 @@
 
 **Expected Result:** The selected product should be removed from the shopping cart.
 
-**Actual Result:** Not Executed.
+**Actual Result:** Sauce Labs Backpack was successfully removed from the shopping cart, and the cart became empty.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
