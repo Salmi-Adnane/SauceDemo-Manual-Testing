@@ -32,9 +32,9 @@
 
 **Expected Result:** Product names and prices should be displayed correctly.
 
-**Actual Result:** Not Executed.
+**Actual Result:** All six product names and their corresponding prices were displayed correctly on the Products page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
