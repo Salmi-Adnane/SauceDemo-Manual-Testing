@@ -1,6 +1,7 @@
-# Shopping Cart Module – Test Cases.
+# Shopping Cart Module – Test Cases
 
-## Test Case 1: TC_CART_001
+## 1. Test Case: TC_CART_001
+
 **Title:** Verify Shopping Cart Page Display
 
 **Preconditions:** User is logged in.
@@ -18,7 +19,8 @@
 
 ---
 
-## Test Case 2: TC_CART_002
+## 2. Test Case: TC_CART_002
+
 **Title:** Verify Added Product in Shopping Cart
 
 **Preconditions:** At least one product has been added to the cart.
@@ -36,7 +38,8 @@
 
 ---
 
-## Test Case 3: TC_CART_003
+## 3. Test Case: TC_CART_003
+
 **Title:** Verify Product Quantity in Shopping Cart
 
 **Preconditions:** A product has been added to the cart.
@@ -53,7 +56,8 @@
 
 ---
 
-## Test Case 4: TC_CART_004
+## 4. Test Case: TC_CART_004
+
 **Title:** Remove Product from Shopping Cart
 
 **Preconditions:** At least one product is available in the cart.
@@ -71,7 +75,8 @@
 
 ---
 
-## Test Case 5: TC_CART_005
+## 5. Test Case: TC_CART_005
+
 **Title:** Verify Cart Badge After Removing Product
 
 **Preconditions:** At least one product has been added to the cart.
@@ -90,7 +95,8 @@
 
 ---
 
-## Test Case 6: TC_CART_006
+## 6. Test Case: TC_CART_006
+
 **Title:** Add Multiple Products to Shopping Cart
 
 **Preconditions:** User is on the Products page.
@@ -109,7 +115,8 @@
 
 ---
 
-## Test Case 7: TC_CART_007
+## 7. Test Case: TC_CART_007
+
 **Title:** Verify Cart Badge with Multiple Products
 
 **Preconditions:** Two products have been added to the cart.
@@ -126,7 +133,8 @@
 
 ---
 
-## Test Case 8: TC_CART_008
+## 8. Test Case: TC_CART_008
+
 **Title:** Continue Shopping Navigation
 
 **Preconditions:** User is on the Shopping Cart page.
@@ -143,7 +151,8 @@
 
 ---
 
-## Test Case 9: TC_CART_009
+## 9. Test Case: TC_CART_009
+
 **Title:** Verify Checkout Button Navigation
 
 **Preconditions:** At least one product has been added to the cart.
@@ -161,7 +170,8 @@
 
 ---
 
-## Test Case 10: TC_CART_010
+## 10. Test Case: TC_CART_010
+
 **Title:** Verify Empty Shopping Cart
 
 **Preconditions:** Shopping cart contains no products.
@@ -177,16 +187,38 @@
 
 **Status:** PASSED.
 
-## Test Execution Summary – Shopping Cart Module
+---
+
+## 11. Test Execution Summary – Shopping Cart Module
 
 | Metric | Result |
 |---|---:|
 | Total Test Cases | 10 |
 | Passed | 10 |
 | Failed | 0 |
+| Blocked | 0 |
 | Not Executed | 0 |
 | Pass Rate | 100% |
 
 **Module Status:** Completed
 
 All 10 Shopping Cart Module test cases were executed successfully. No failures were reported.
+
+---
+
+## 12. Evidence
+
+Screenshots are stored in the `Evidence/` directory.
+
+| Test Case ID | Evidence File |
+|---|---|
+| TC_CART_001 | TC_CART_001_Passed.png |
+| TC_CART_002 | TC_CART_002_Passed.png |
+| TC_CART_003 | TC_CART_003_Passed.png |
+| TC_CART_004 | TC_CART_004_Passed.png |
+| TC_CART_005 | TC_CART_005_Passed.png |
+| TC_CART_006 | TC_CART_006_Passed.png |
+| TC_CART_007 | TC_CART_007_Passed.png |
+| TC_CART_008 | TC_CART_008_Passed.png |
+| TC_CART_009 | TC_CART_009_Passed.png |
+| TC_CART_010 | TC_CART_010_Passed.png |
