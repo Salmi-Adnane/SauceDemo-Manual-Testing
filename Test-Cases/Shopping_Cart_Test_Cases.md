@@ -84,9 +84,9 @@
 
 **Expected Result:** The cart badge should disappear when the cart becomes empty.
 
-**Actual Result:** Not Executed.
+**Actual Result:** The shopping cart badge disappeared after the product was removed and the cart became empty.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
