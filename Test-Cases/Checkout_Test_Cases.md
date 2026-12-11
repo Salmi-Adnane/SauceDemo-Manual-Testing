@@ -33,9 +33,9 @@
 
 **Expected Result:** The application should navigate to the Checkout Overview page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After entering valid customer information and clicking Continue, the application successfully navigated to the Checkout: Overview page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
