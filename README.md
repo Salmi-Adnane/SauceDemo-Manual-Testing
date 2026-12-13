@@ -47,7 +47,6 @@ The project covers five functional modules:
 
 ### 1. Login Module
 
-Test scenarios include:
 - Login with valid credentials.
 - Login with invalid username.
 - Login with invalid password.
@@ -57,7 +56,6 @@ Test scenarios include:
 
 ### 2. Products Module
 
-Test scenarios include:
 - Products page display.
 - Product names and prices verification.
 - Product images verification.
@@ -69,7 +67,6 @@ Test scenarios include:
 
 ### 3. Shopping Cart Module
 
-Test scenarios include:
 - Shopping cart page display.
 - Product information verification.
 - Product quantity verification.
@@ -82,7 +79,6 @@ Test scenarios include:
 
 ### 4. Checkout Module
 
-Test scenarios include:
 - Checkout Information page display.
 - Valid customer information.
 - First Name required validation.
@@ -96,7 +92,6 @@ Test scenarios include:
 
 ### 5. Navigation Module
 
-Test scenarios include:
 - Main menu display.
 - All Items navigation.
 - About link navigation.
@@ -128,8 +123,16 @@ A total of **50 test cases** were executed across five functional modules.
 - **Total Test Cases:** 50
 - **Passed:** 49
 - **Failed:** 1
+- **Blocked:** 0
+- **Not Executed:** 0
 - **Overall Pass Rate:** 98%
 - **Defects Identified:** 1
+
+For detailed results, see [Test Execution Report](Test-Execution/Test_Execution_Report.md).
+
+For additional analysis, see [Test Metrics](Test-Execution/Test_Metrics.md).
+
+For the final execution overview, see [Test Summary Report](Test-Execution/Test_Summary_Report.md).
 
 ---
 
@@ -160,7 +163,13 @@ The application should reset the shopping cart and restore the product button to
 
 The cart badge disappeared, but the product button remained in the "Remove" state.
 
-**Detailed Bug Report:** `Bug-Reports/BUG_NAV_001.md`
+**Detailed Bug Report:** [BUG_NAV_001](Bug-Reports/BUG_NAV_001.md)
+
+**Related Documentation:**
+- [Bug Life Cycle](Bug-Reports/Bug_Life_Cycle.md)
+- [Bug Tracking Report](Bug-Reports/Bug_Tracking_Report.md)
+
+**Note:** The defect remains unresolved. No fix or successful retest has been confirmed.
 
 ---
 
@@ -182,10 +191,14 @@ saucedemo-manual-testing/
 │   └── Navigation_Test_Cases.md
 │
 ├── Test-Execution/
-│   └── Test_Execution_Report.md
+│   ├── Test_Execution_Report.md
+│   ├── Test_Metrics.md
+│   └── Test_Summary_Report.md
 │
 ├── Bug-Reports/
-│   └── BUG_NAV_001.md
+│   ├── BUG_NAV_001.md
+│   ├── Bug_Life_Cycle.md
+│   └── Bug_Tracking_Report.md
 │
 └── Evidence/
     ├── TC_LOGIN_001_Passed.png
@@ -196,13 +209,13 @@ saucedemo-manual-testing/
     └── TC_NAV_007_Failed.png
 ```
 
-*Note: The Evidence directory contains the screenshots associated with the executed test cases. The filenames above are examples.*
+*Note: The Evidence directory contains screenshots associated with the executed test cases. The filenames above are examples.*
 
 ---
 
 ## 📸 Test Evidence
 
-Screenshots are used to document actual test execution results.
+Screenshots are used to document actual test execution results and provide visual evidence.
 
 **Evidence Naming Convention:**
 
@@ -225,21 +238,27 @@ TC_NAV_007_Failed.png
 
 ## 📚 QA Documentation
 
-The project includes the following documentation:
-
 | Document | Description |
 |---|---|
-| Test Plan | Testing objectives, scope, and approach |
-| Test Cases | Detailed test scenarios and expected results |
-| Test Execution Report | Actual execution results and statistics |
-| Bug Reports | Documented defects and reproduction steps |
-| Test Evidence | Screenshots supporting execution results |
+| [Test Plan](Test-Plan/Test_Plan.md) | Testing objectives, scope, and approach |
+| [Login Test Cases](Test-Cases/Login_Test_Cases.md) | Login test scenarios and results |
+| [Products Test Cases](Test-Cases/Products_Test_Cases.md) | Products test scenarios and results |
+| [Shopping Cart Test Cases](Test-Cases/Shopping_Cart_Test_Cases.md) | Cart test scenarios and results |
+| [Checkout Test Cases](Test-Cases/Checkout_Test_Cases.md) | Checkout test scenarios and results |
+| [Navigation Test Cases](Test-Cases/Navigation_Test_Cases.md) | Navigation test scenarios and results |
+| [Test Execution Report](Test-Execution/Test_Execution_Report.md) | Actual execution results and statistics |
+| [Test Metrics](Test-Execution/Test_Metrics.md) | Test execution metrics and percentages |
+| [Test Summary Report](Test-Execution/Test_Summary_Report.md) | Final testing overview |
+| [Bug Report](Bug-Reports/BUG_NAV_001.md) | Detailed defect description |
+| [Bug Life Cycle](Bug-Reports/Bug_Life_Cycle.md) | Defect management process |
+| [Bug Tracking Report](Bug-Reports/Bug_Tracking_Report.md) | Defect tracking and status overview |
 
 ---
 
 ## 💡 Skills Demonstrated
 
 ### Manual Testing
+
 - Functional Testing
 - Positive and Negative Testing
 - Black-Box Testing
@@ -249,16 +268,20 @@ The project includes the following documentation:
 - End-to-End Testing concepts
 
 ### Test Documentation
+
 - Test Planning
 - Test Case Design
 - Test Execution
 - Actual vs Expected Results
 - Bug Reporting
 - Test Evidence Management
+- Test Summary Reporting
 
 ### Quality Assurance
+
 - Defect Identification
 - Severity and Priority Classification
+- Bug Life Cycle Documentation
 - Test Result Analysis
 - Functional Validation
 - Application Behavior Verification
@@ -271,7 +294,6 @@ Planned enhancements to extend this portfolio:
 
 - Expand test coverage with additional edge cases.
 - Re-test documented defects after fixes.
-- Add more detailed defect lifecycle documentation.
 - Introduce API testing using Postman.
 - Develop automated test scripts using Selenium or Playwright.
 - Explore AI-assisted test case generation and test analysis.
@@ -294,8 +316,10 @@ This project demonstrates a structured approach to manual functional testing thr
 
 The execution resulted in 49 passed test cases and one identified defect, achieving an overall pass rate of 98%.
 
-It reflects practical QA activities, including test design, execution, defect reporting, evidence collection, and results analysis.
+It reflects practical QA activities, including test design, execution, defect reporting, evidence collection, test metrics, and results analysis.
 
 **Project Status:** Test Execution Completed – 5 Modules.
 
 **Overall Test Pass Rate:** 98%.
+
+**Open Defects:** 1.
