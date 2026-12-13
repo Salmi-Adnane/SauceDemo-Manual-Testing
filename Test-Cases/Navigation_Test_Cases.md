@@ -185,9 +185,9 @@
 
 **Expected Result:** The application should return to the Shopping Cart page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking the browser Forward button, the application successfully returned to the Shopping Cart page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
@@ -196,12 +196,19 @@
 | Metric | Result |
 |---|---:|
 | Total Test Cases | 10 |
-| Passed | 0 |
-| Failed | 0 |
-| Not Executed | 10 |
-| Pass Rate | Pending |
+| Passed | 9 |
+| Failed | 1 |
+| Blocked | 0 |
+| Not Executed | 0 |
+| Pass Rate | 90% |
 
-**Module Status:** Not Started
+**Module Status:** Completed with 1 Open Defect.
+
+**Failed Test Case:** TC_NAV_007
+
+**Related Bug:** BUG_NAV_001
+
+All Navigation test cases were executed. One defect was identified in the Reset App State functionality.
 
 ---
 
