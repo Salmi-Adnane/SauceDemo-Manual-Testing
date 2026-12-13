@@ -151,9 +151,9 @@
 
 **Expected Result:** The application should return to the Products page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking the Cancel button on the Checkout Overview page, the application successfully navigated back to the Products page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
