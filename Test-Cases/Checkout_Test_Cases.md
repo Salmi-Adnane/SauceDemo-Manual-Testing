@@ -133,9 +133,9 @@
 
 **Expected Result:** The Total should equal Item Total plus Tax.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The Item Total, Tax, and Total amounts were displayed correctly. The Total amount matched the sum of Item Total and Tax.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
