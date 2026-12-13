@@ -6,84 +6,106 @@
 |---|---|
 | Project Name | SauceDemo Manual Testing |
 | Application | SauceDemo |
-| Test Modules | Login, Products, Shopping Cart |
-| Testing Type | Manual Testing |
-| Execution Status | In Progress |
-| Total Test Cases Executed | 30 |
+| Test Type | Manual Functional Testing |
+| Testing Approach | Black-Box Testing |
+| Test Environment | SauceDemo Web Application |
+| Test Execution Status | Completed for the four documented modules |
 
 ## 2. Test Execution Summary
 
-| Status | Count |
+| Module | Total Test Cases | Passed | Failed | Not Executed | Pass Rate |
+|---|---:|---:|---:|---:|---:|
+| Login | 10 | 10 | 0 | 0 | 100% |
+| Products | 10 | 10 | 0 | 0 | 100% |
+| Shopping Cart | 10 | 10 | 0 | 0 | 100% |
+| Checkout | 10 | 10 | 0 | 0 | 100% |
+| **Total** | **40** | **40** | **0** | **0** | **100%** |
+
+## 3. Login Module Results
+
+- Total Test Cases: 10
+- Passed: 10
+- Failed: 0
+- Not Executed: 0
+- Pass Rate: 100%
+- Module Status: Completed
+
+All Login test cases were executed successfully, covering valid credentials, invalid credentials, locked-out users, empty fields, and case sensitivity.
+
+## 4. Products Module Results
+
+- Total Test Cases: 10
+- Passed: 10
+- Failed: 0
+- Not Executed: 0
+- Pass Rate: 100%
+- Module Status: Completed
+
+The Products module tests covered product listing, product names and prices, product images, sorting functionality, product details, Add to Cart functionality, and cart badge updates.
+
+## 5. Shopping Cart Module Results
+
+- Total Test Cases: 10
+- Passed: 10
+- Failed: 0
+- Not Executed: 0
+- Pass Rate: 100%
+- Module Status: Completed
+
+The Shopping Cart module tests covered cart display, product information, quantity, removing products, cart badge behavior, multiple products, Continue Shopping navigation, Checkout navigation, and empty cart behavior.
+
+## 6. Checkout Module Results
+
+- Total Test Cases: 10
+- Passed: 10
+- Failed: 0
+- Not Executed: 0
+- Pass Rate: 100%
+- Module Status: Completed
+
+The Checkout module tests covered:
+- Checkout Information page display.
+- Valid customer information.
+- Required field validation for First Name, Last Name, and Postal Code.
+- Checkout Overview product information.
+- Price and tax calculation.
+- Cancel button navigation.
+- Finish order functionality.
+- Order confirmation message.
+
+## 7. Overall Test Execution Results
+
+| Metric | Result |
 |---|---:|
-| Passed | 30 |
+| Total Test Cases | 40 |
+| Passed | 40 |
 | Failed | 0 |
 | Blocked | 0 |
 | Not Executed | 0 |
-| **Total** | **30** |
+| Overall Pass Rate | 100% |
 
-**Pass Rate:** 100%
+## 8. Test Evidence
 
-### Module Summary
+Screenshots are organized in the `Evidence/` directory.
 
-| Module | Total | Passed | Failed |
-|---|---:|---:|---:|
-| Login | 10 | 10 | 0 |
-| Products | 10 | 10 | 0 |
-| Shopping Cart | 10 | 10 | 0 |
-| **Total** | **30** | **30** | **0** |
+Evidence naming convention:
 
-## 3. Test Execution Results
+`TC_[MODULE]_[NUMBER]_Passed.png`
 
-### 3.1 Login Module
-All 10 Login test cases passed successfully.
+Examples:
+- `TC_LOGIN_001_Passed.png`
+- `TC_PRODUCT_001_Passed.png`
+- `TC_CART_001_Passed.png`
+- `TC_CHECKOUT_001_Passed.png`
 
-### 3.2 Products Module
-All 10 Products test cases passed successfully.
+## 9. Conclusion
 
-### 3.3 Shopping Cart Module
-All 10 Shopping Cart test cases passed successfully.
+The manual testing activities for the Login, Products, Shopping Cart, and Checkout modules were completed.
 
-## 4. Test Environment
+A total of 40 test cases were executed, with all 40 reported as Passed.
 
-- Application: SauceDemo
-- URL: https://www.saucedemo.com/
-- Testing Approach: Manual Testing
-- Browser: [Enter browser name and version]
-- Operating System: [Enter operating system]
-- Test Account: standard_user
+No failed test cases were reported during the documented execution.
 
-## 5. Defects Summary
-
-No unexpected behavior was reported during the execution of the 30 test cases.
-
-| Metric | Count |
-|---|---:|
-| Defects Reported | 0 |
-| Failed Test Cases | 0 |
-
-## 6. Overall Test Conclusion
-
-All 30 test cases across the Login, Products, and Shopping Cart modules were executed successfully.
-
-The application behaved as expected for all tested scenarios.
+**Overall Project Status:** Completed for the four tested modules.
 
 **Overall Pass Rate:** 100%
-
-**Completed Modules:**
-- Login
-- Products
-- Shopping Cart
-
-**Final Project Status:** In Progress
-
-The Checkout and Navigation modules are planned for future testing.
-
-## 7. Evidence
-
-Screenshots are stored in the `Evidence/` directory.
-
-Each screenshot is named according to its corresponding test case ID.
-
-- Login: TC_LOGIN_001_Passed.png to TC_LOGIN_010_Passed.png
-- Products: TC_PRODUCT_001_Passed.png to TC_PRODUCT_010_Passed.png
-- Shopping Cart: TC_CART_001_Passed.png to TC_CART_010_Passed.png
