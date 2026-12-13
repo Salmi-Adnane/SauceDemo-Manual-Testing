@@ -30,9 +30,9 @@
 
 **Expected Result:** The application should navigate to the Products page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking All Items, the application successfully navigated to the Products page and displayed the product listing.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
