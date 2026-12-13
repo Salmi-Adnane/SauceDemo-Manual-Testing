@@ -86,9 +86,9 @@
 
 **Expected Result:** The user should successfully log in and access the Products page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After entering valid credentials and clicking Login, the user successfully logged in and was redirected to the Products page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
