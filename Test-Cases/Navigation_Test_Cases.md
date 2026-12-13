@@ -48,9 +48,9 @@
 
 **Expected Result:** The application should navigate to the Sauce Labs website.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking About, the application successfully redirected to the official Sauce Labs website.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
