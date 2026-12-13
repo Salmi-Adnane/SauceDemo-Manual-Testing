@@ -169,9 +169,9 @@
 
 **Expected Result:** The order should be completed successfully and the confirmation page should be displayed.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking the Finish button on the Checkout Overview page, the application successfully displayed the order confirmation page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
