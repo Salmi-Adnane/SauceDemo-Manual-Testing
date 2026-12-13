@@ -167,9 +167,9 @@
 
 **Expected Result:** The application should return to the previous Products page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking the browser Back button from the Shopping Cart page, the application successfully returned to the Products page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
