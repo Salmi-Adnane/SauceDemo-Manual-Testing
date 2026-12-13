@@ -124,9 +124,15 @@
 
 **Expected Result:** The application state should be reset. The cart badge should disappear and product buttons should return to their initial states.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking Reset App State, the shopping cart badge disappeared successfully. However, the product button remained in the "Remove" state instead of returning to "Add to cart".
 
-**Status:** NOT EXECUTED.
+**Status:** FAILED.
+
+**Defect:** The Reset App State functionality does not correctly reset the product button state.
+
+**Severity:** Medium
+
+**Priority:** High
 
 ---
 
