@@ -188,9 +188,9 @@
 
 **Expected Result:** The application should display the order confirmation message: "Thank you for your order!"
 
-**Actual Result:** Pending execution.
+**Actual Result:** The application successfully displayed the order confirmation message: "Thank you for your order!"
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
