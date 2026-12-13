@@ -93,9 +93,9 @@
 
 **Expected Result:** The application should display a validation message indicating that Postal Code is required.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The application displayed the validation error: "Error: Postal Code is required" when the Zip/Postal Code field was left empty.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
