@@ -105,9 +105,9 @@
 
 **Expected Result:** The navigation menu should close and the Products page should remain visible.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The navigation menu closed successfully after clicking the X button, and the Products page remained visible.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
