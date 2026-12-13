@@ -148,9 +148,9 @@
 
 **Expected Result:** The application should navigate to the Shopping Cart page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking the shopping cart icon, the application successfully navigated to the Shopping Cart page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
