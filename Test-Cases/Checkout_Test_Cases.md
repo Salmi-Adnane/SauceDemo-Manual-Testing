@@ -73,9 +73,9 @@
 
 **Expected Result:** The application should display a validation message indicating that Last Name is required.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The application displayed the validation error: "Error: Last Name is required" when the Last Name field was left empty.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
