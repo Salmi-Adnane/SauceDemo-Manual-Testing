@@ -9,103 +9,164 @@
 | Test Type | Manual Functional Testing |
 | Testing Approach | Black-Box Testing |
 | Test Environment | SauceDemo Web Application |
-| Test Execution Status | Completed for the four documented modules |
+| Test Execution | Completed for 5 Modules |
 
-## 2. Test Execution Summary
+## 2. Overall Test Execution Summary
 
-| Module | Total Test Cases | Passed | Failed | Not Executed | Pass Rate |
-|---|---:|---:|---:|---:|---:|
-| Login | 10 | 10 | 0 | 0 | 100% |
-| Products | 10 | 10 | 0 | 0 | 100% |
-| Shopping Cart | 10 | 10 | 0 | 0 | 100% |
-| Checkout | 10 | 10 | 0 | 0 | 100% |
-| **Total** | **40** | **40** | **0** | **0** | **100%** |
+| Module | Total | Passed | Failed | Pass Rate |
+|---|---:|---:|---:|---:|
+| Login | 10 | 10 | 0 | 100% |
+| Products | 10 | 10 | 0 | 100% |
+| Shopping Cart | 10 | 10 | 0 | 100% |
+| Checkout | 10 | 10 | 0 | 100% |
+| Navigation | 10 | 9 | 1 | 90% |
+| **Total** | **50** | **49** | **1** | **98%** |
 
 ## 3. Login Module Results
 
 - Total Test Cases: 10
 - Passed: 10
 - Failed: 0
-- Not Executed: 0
 - Pass Rate: 100%
-- Module Status: Completed
+- Status: Completed
 
-All Login test cases were executed successfully, covering valid credentials, invalid credentials, locked-out users, empty fields, and case sensitivity.
+Test coverage:
+- Valid login credentials.
+- Locked-out user.
+- Invalid username and password.
+- Empty input validation.
+- Case sensitivity validation.
 
 ## 4. Products Module Results
 
 - Total Test Cases: 10
 - Passed: 10
 - Failed: 0
-- Not Executed: 0
 - Pass Rate: 100%
-- Module Status: Completed
+- Status: Completed
 
-The Products module tests covered product listing, product names and prices, product images, sorting functionality, product details, Add to Cart functionality, and cart badge updates.
+Test coverage:
+- Products page display.
+- Product names and prices.
+- Product images.
+- Sorting by name and price.
+- Product details.
+- Add to Cart functionality.
+- Shopping cart badge updates.
 
 ## 5. Shopping Cart Module Results
 
 - Total Test Cases: 10
 - Passed: 10
 - Failed: 0
-- Not Executed: 0
 - Pass Rate: 100%
-- Module Status: Completed
+- Status: Completed
 
-The Shopping Cart module tests covered cart display, product information, quantity, removing products, cart badge behavior, multiple products, Continue Shopping navigation, Checkout navigation, and empty cart behavior.
+Test coverage:
+- Shopping cart page display.
+- Product information and quantity.
+- Remove product functionality.
+- Cart badge updates.
+- Multiple products.
+- Continue Shopping navigation.
+- Checkout navigation.
+- Empty shopping cart.
 
 ## 6. Checkout Module Results
 
 - Total Test Cases: 10
 - Passed: 10
 - Failed: 0
-- Not Executed: 0
 - Pass Rate: 100%
-- Module Status: Completed
+- Status: Completed
 
-The Checkout module tests covered:
-- Checkout Information page display.
+Test coverage:
+- Checkout Information page.
 - Valid customer information.
-- Required field validation for First Name, Last Name, and Postal Code.
+- Required field validation.
 - Checkout Overview product information.
 - Price and tax calculation.
-- Cancel button navigation.
+- Cancel functionality.
 - Finish order functionality.
 - Order confirmation message.
 
-## 7. Overall Test Execution Results
+## 7. Navigation Module Results
 
-| Metric | Result |
-|---|---:|
-| Total Test Cases | 40 |
-| Passed | 40 |
-| Failed | 0 |
-| Blocked | 0 |
-| Not Executed | 0 |
-| Overall Pass Rate | 100% |
+- Total Test Cases: 10
+- Passed: 9
+- Failed: 1
+- Pass Rate: 90%
+- Status: Completed with 1 reported defect.
 
-## 8. Test Evidence
+Test coverage:
+- Main menu display.
+- All Items navigation.
+- About link navigation.
+- Logout functionality.
+- Login after logout.
+- Menu close button.
+- Reset App State.
+- Shopping Cart navigation.
+- Browser Back navigation.
+- Browser Forward navigation.
+
+### Failed Test Case
+
+**Test Case ID:** TC_NAV_007
+
+**Title:** Verify Reset App State Functionality
+
+**Actual Result:**
+
+After clicking Reset App State, the shopping cart badge disappeared successfully. However, the product button remained in the "Remove" state instead of returning to "Add to cart".
+
+**Related Bug ID:** BUG_NAV_001
+
+**Severity:** Medium
+
+**Priority:** High
+
+**Status:** New
+
+## 8. Bug Summary
+
+| Bug ID | Description | Severity | Priority | Status |
+|---|---|---|---|---|
+| BUG_NAV_001 | Product button remains in Remove state after Reset App State | Medium | High | New |
+
+**Total Bugs Identified:** 1
+
+## 9. Test Evidence
 
 Screenshots are organized in the `Evidence/` directory.
 
-Evidence naming convention:
+Naming convention:
 
-`TC_[MODULE]_[NUMBER]_Passed.png`
+`TC_[MODULE]_[NUMBER]_[STATUS].png`
 
 Examples:
-- `TC_LOGIN_001_Passed.png`
-- `TC_PRODUCT_001_Passed.png`
-- `TC_CART_001_Passed.png`
-- `TC_CHECKOUT_001_Passed.png`
+- TC_LOGIN_001_Passed.png
+- TC_PRODUCT_001_Passed.png
+- TC_CART_001_Passed.png
+- TC_CHECKOUT_001_Passed.png
+- TC_NAV_001_Passed.png
+- TC_NAV_007_Failed.png
 
-## 9. Conclusion
+## 10. Conclusion
 
-The manual testing activities for the Login, Products, Shopping Cart, and Checkout modules were completed.
+Manual functional testing was completed across five SauceDemo application modules.
 
-A total of 40 test cases were executed, with all 40 reported as Passed.
+A total of 50 test cases were executed:
+- 49 test cases passed.
+- 1 test case failed.
+- 1 defect was documented.
 
-No failed test cases were reported during the documented execution.
+The overall pass rate is 98%.
 
-**Overall Project Status:** Completed for the four tested modules.
+The identified defect concerns the Reset App State functionality and is documented in BUG_NAV_001.
 
-**Overall Pass Rate:** 100%
+**Overall Test Execution Status:** Completed
+
+**Overall Pass Rate:** 98%
+
+**Defect Status:** 1 New Defect
