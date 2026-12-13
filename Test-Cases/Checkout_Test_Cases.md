@@ -113,9 +113,9 @@
 
 **Expected Result:** The Checkout Overview page should display the correct product information.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The Checkout Overview page displayed the Sauce Labs Backpack with the correct product name, price ($15.99), and quantity (1).
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
