@@ -53,9 +53,9 @@
 
 **Expected Result:** The application should display a validation message indicating that First Name is required.
 
-**Actual Result:** Pending execution.
+**Actual Result:** The application displayed the validation error: "Error: First Name is required" when the First Name field was left empty.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
