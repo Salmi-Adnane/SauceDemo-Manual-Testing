@@ -67,9 +67,9 @@
 
 **Expected Result:** The user should be logged out and redirected to the login page.
 
-**Actual Result:** Pending execution.
+**Actual Result:** After clicking Logout, the user was successfully logged out and redirected to the Login page.
 
-**Status:** NOT EXECUTED.
+**Status:** PASSED.
 
 ---
 
